@@ -14,8 +14,6 @@ $$    H_0: \max_{k = 1}^K q^0_k \leq \varepsilon \text{ vs. } H_1: \max_{k = 1}^
 
 Rejecting the null hypothesis of (2) is positive evidence that one reference population contributes predominantly to the individual's ancestry, while secondary contributions remain possible. Rejecting the null hypothesis of (1) is positive evidence for admixed ancestry. Both tests are calibrated by a constrained parametric bootstrap: data are generated under a null-constrained maximum likelihood estimator, and the critical value is the corresponding quantile of the bootstrap distribution of $\max_k \hat q_k$.
 
-> **Note for users of the earlier version of this code.** The computation of the null-constrained maximum likelihood estimator and the EM iteration have changed, and results obtained with the previous implementation do not match the tables and figures of the paper. See [CHANGELOG.md](CHANGELOG.md) and the implementation notes below.
-
 ## Installation
 
 Python 3.9 or newer, with
