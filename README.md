@@ -1,6 +1,6 @@
 # Constrained Based Bootstrap Model in the Admixture Model
 
-This repository contains the code that corresponds to the paper (Testing for Single-Population Ancestry in the Admixture Model)[https://arxiv.org/abs/2606.01990].
+This repository contains the code that corresponds to the paper [Testing for Single-Population Ancestry in the Admixture Model](https://arxiv.org/abs/2606.01990).
 
 ## Background
 
