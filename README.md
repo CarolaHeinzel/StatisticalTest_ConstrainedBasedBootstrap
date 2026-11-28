@@ -87,12 +87,6 @@ which is solved by the same EM iteration. Maximising over the $K$ choices of $k$
 
 **Computational cost.** One test decision with `B = 100` takes on the order of 0.03 s for $K = 2$, $M = 100$ and 1 s for $K = 5$, $M = 500$ on a single core, growing sublinearly in $M$. The bootstrap replicates are independent, so the procedure parallelises almost perfectly.
 
-## References
-
-Balding, D. J. and Nichols, R. A. (1995). A method for quantifying differentiation between populations at multi-allelic loci and its implications for investigating identity and paternity. *Genetica* 96, 3–12.
-
-Varadhan, R. and Roland, C. (2008). Simple and globally convergent methods for accelerating the convergence of any EM algorithm. *Scandinavian Journal of Statistics* 35, 335–353.
-
 ### Funding Acknowledgement
 
 Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – Project-ID 499552394 – SFB 1597.
